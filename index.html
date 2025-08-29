@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Redirecionando...</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17015440924"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'AW-17015440924');
+  </script>
+
+  <!-- Snippet de conversão para clique no WhatsApp -->
+  <script>
+    function gtag_report_conversion(url) {
+      var callback = function () {
+        if (typeof(url) != 'undefined') {
+          window.location = url;
+        }
+      };
+      gtag('event', 'conversion', {
+          'send_to': 'AW-17015440924/PFIcNiYPZADEJYMzLE',
+          'event_callback': callback
+      });
+      return false;
+    }
+  </script>
+
+  <!-- Redireciona automaticamente para a landing -->
+  <meta http-equiv="refresh" content="0; url=/G-A---Advocacia-Personalizada/">
+  <script>
+    window.location.href = '/G-A---Advocacia-Personalizada/';
+  </script>
+</head>
+<body>
+  <p>Redirecionando para o site principal...</p>
+</body>
+</html>
